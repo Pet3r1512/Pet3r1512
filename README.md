@@ -47,10 +47,10 @@ I am working on [Zemonie](https://www.zemonie.site/) which is a Money Management
    - <strong>Learning</strong>: System Design, DevOps, Testing, Cloud 
 
 ### Most used Languages
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Pet3r1512&layout=compact)](https://github.com/anuraghazra/github-readme-stats)
+[![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=Pet3r1512&layout=compact)](https://github.com/anuraghazra/github-readme-stats)
 
 ### My Stats
-[![Pet3r's GitHub stats](https://github-readme-stats.vercel.app/api?username=Pet3r1512&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage)](https://github.com/anuraghazra/github-readme-stats)
+[![Pet3r's GitHub stats](https://github-stats-extended.vercel.app/api?username=Pet3r1512&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage)](https://github.com/anuraghazra/github-readme-stats)
 
 ### Leetcode Stats
 ![Leetcode Stats](https://leetcard.jacoblin.cool/Pet3r1512?theme=nord&font=Viga)
