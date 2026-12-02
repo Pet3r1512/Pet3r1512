@@ -1,56 +1,58 @@
-# Hi there 👋 
+# Peter Pham
 
-# My name is Peter <3 from Vietnam ![](https://raw.githubusercontent.com/stevenrskelton/flag-icon/master/png/36/country-4x3/vn.png) and currently living in Australia ![](https://raw.githubusercontent.com/stevenrskelton/flag-icon/master/png/36/country-4x3/au.png)
+**Full-stack Software Engineer** based in Sydney, Australia 🇦🇺 (originally from Vietnam 🇻🇳)
 
-## Current Project
+I build, test and ship web applications with React, TypeScript and Node.js. My work covers REST/tRPC APIs, PostgreSQL, authentication, and CI/CD pipelines. I care about maintainable code, performance, and delivering end-to-end.
 
-<div align="center">
-   <img class="m" src="https://raw.githubusercontent.com/Pet3r1512/Zemonie/refs/heads/master/public/zemonie_logo.webp" />
-</div>
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-111827?style=flat-square)](#)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-peterpham1512-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/peterpham1512/)
+[![Email](https://img.shields.io/badge/Email-peter1512.dev@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:peter1512.dev@gmail.com)
 
-I am working on [Zemonie](https://www.zemonie.site/) which is a Money Management tool for GenZ. Users can track their income and spendings a long with other analytics from their finance behaviours. Take a look of [Zemonie Repo](https://github.com/Pet3r1512/Zemonie) and give me a star to support me 🥰.
+---
 
-## Technology Envovled
-   - <strong>Programming Languages</strong>: Python
- 
-   - <strong>Web Development</strong>: 
-      - HTML5(HTML-preprocessors: Pug, Handlebars, EJS), CSS3(CSS-preprocessors: SASS, CSS Frameworks: Bootstrap, TailwindCSS), JavaSript(ES6), TypeScript
-      - Libraries and Frameworks: ReactJS, NextJS, ExpressJS, Hono, Vite - ReactJS
-      - UI Libraries: MUI, DaisyUI, Shadcn, Tailwind Material, Aceternity
-      - Other tools: tRPC, Tanstack Query, Tanstack Router, React-hook-form
-      - Build tools: Vite, Tsup
-   
-   - <strong>Databases</strong>: 
-      - SQL: MS SQL Server, SQLite, PostgreSQL
-      - NoSQL: MongoDB
-      - ORMs: Prisma, Drizzle
-      - Google Firebase, Supabase, Planetscale, Xata, Neon
+## Featured Projects
 
-   - <strong>Deploy & hosting</strong>: Vercel, Railway, Gtihub Pages, Render, Koyeb, Cloudflare
+### [Zemonie](https://www.zemonie.site/) · Personal finance platform
+Full-stack app for tracking transactions, budgets and spending analytics.
+- **Stack:** React, TypeScript, Hono, tRPC, PostgreSQL (Neon), Cloudflare Workers
+- Cut initial database request latency from **2s+ to ~90ms** using scheduled Cron Triggers to counter Neon scale-to-zero
+- Auth hardening with Cloudflare Turnstile and progressive email-based login lockout (Cloudflare KV)
+- Dockerised dev environment, GitHub Actions CI/CD with PR staging deploys and tag-triggered production releases
+- Playwright end-to-end tests; **17 production releases** with semantic versioning
+- [Repository](https://github.com/Pet3r1512/Zemonie)
 
-   - <strong>Testing</strong>: Vitest, Playwright, Storybook (learning)
+### [DevIniter](https://deviniter.vercel.app) · Open-source CLI
+Interactive CLI for scaffolding Next.js, Vite and TanStack Start projects, with a documentation site.
+- **485 weekly downloads** and 14 GitHub stars
 
-   - <strong>CI/CD</strong>: Github Actions, Vercel, Docker (learning)
+### [LThai Driving School](https://lthaidrivingschool.com.au) · Client website and booking system
+Replaced a fully manual process with automated lesson booking via the Google Calendar API, contributing to a **30% increase in customers**.
 
-   - <strong>Design Ideas</strong>: Figma Community, Dribbble, Pinterest
+---
 
-   - <strong>Package managements</strong>: npm, pnpm
+## Tech Stack
 
-   - <strong>UI/UX Designing</strong>: Figma
+| Area | Tools |
+|---|---|
+| **Languages** | TypeScript, JavaScript, SQL, Python |
+| **Frontend** | React, Next.js, TanStack Query/Router, Zustand, Tailwind CSS, Vite |
+| **Backend** | Node.js, Hono, Express, tRPC, REST |
+| **Databases** | PostgreSQL, MySQL, MongoDB, Prisma, Drizzle, Neon, Supabase |
+| **Cloud & DevOps** | Cloudflare Workers, Vercel, Docker, GitHub Actions |
+| **Testing** | Vitest, React Testing Library, Playwright, Storybook |
+| **Tools** | Git, Notion, Jira, Postman, Figma |
 
-   - <strong>Tools</strong>: Visual Studio Code, Git, Terminal (Powershell), Warp, Alacritty, Fork
+---
 
-   - <strong>Collaboration & Task Management tools</strong>: Taskade, Jira, Discord, Notion
+## Currently
 
-   - <strong>Operating Systems</strong>: Windows, MacOS, Linux(Pop OS)
+- 🔨 Building and maintaining Zemonie
+- 📚 Going deeper on system design, DevOps and cloud infrastructure
+- 💼 Open to full-stack software engineering opportunities
 
-   - <strong>Learning</strong>: System Design, DevOps, Testing, Cloud 
+---
 
-### Most used Languages
-[![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=Pet3r1512&layout=compact)](https://github.com/anuraghazra/github-readme-stats)
+## GitHub Stats
 
-### My Stats
-[![Pet3r's GitHub stats](https://github-stats-extended.vercel.app/api?username=Pet3r1512&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage)](https://github.com/anuraghazra/github-readme-stats)
-
-### Leetcode Stats
-![Leetcode Stats](https://leetcard.jacoblin.cool/Pet3r1512?theme=nord&font=Viga)
+[![Peter's GitHub stats](https://github-readme-stats.vercel.app/api?username=Pet3r1512&show_icons=true&hide_border=true&count_private=true)](https://github.com/Pet3r1512)
+[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Pet3r1512&layout=compact&hide_border=true)](https://github.com/Pet3r1512)
