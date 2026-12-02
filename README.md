@@ -13,6 +13,12 @@ I build, test and ship web applications with React, TypeScript and Node.js. My w
 ## Featured Projects
 
 ### [Zemonie](https://www.zemonie.site/) · Personal finance platform
+
+![GitHub Release](https://img.shields.io/github/v/release/Pet3r1512/Zemonie)
+[![CI](https://img.shields.io/github/actions/workflow/status/Pet3r1512/Zemonie/ci.yaml?branch=master&label=CI)](https://github.com/Pet3r1512/Zemonie/actions/workflows/ci.yaml)
+[![Coverage](https://codecov.io/gh/Pet3r1512/Zemonie/branch/master/graph/badge.svg)](https://app.codecov.io/gh/Pet3r1512/Zemonie)
+[![License: AGPL-3.0](https://img.shields.io/github/license/Pet3r1512/Zemonie)](LICENSE)
+
 Full-stack app for tracking transactions, budgets and spending analytics.
 - **Stack:** React, TypeScript, Hono, tRPC, PostgreSQL (Neon), Cloudflare Workers
 - Cut initial database request latency from **2s+ to ~90ms** using scheduled Cron Triggers to counter Neon scale-to-zero
