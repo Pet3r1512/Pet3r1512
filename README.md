@@ -4,7 +4,7 @@
 
 I build, test and ship web applications with React, TypeScript and Node.js. My work covers REST/tRPC APIs, PostgreSQL, authentication, and CI/CD pipelines. I care about maintainable code, performance, and delivering end-to-end.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-111827?style=flat-square)](#)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-111827?style=flat-square)](https://peterphamisme.bolt.host/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-peterpham1512-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/peterpham1512/)
 [![Email](https://img.shields.io/badge/Email-peter1512.dev@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:peter1512.dev@gmail.com)
 
