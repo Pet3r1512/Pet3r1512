@@ -54,5 +54,5 @@ Replaced a fully manual process with automated lesson booking via the Google Cal
 
 ## GitHub Stats
 
-[![Peter's GitHub stats](https://github-readme-stats.vercel.app/api?username=Pet3r1512&show_icons=true&hide_border=true&count_private=true)]([https://github.com/Pet3r1512](https://github-stats-extended.vercel.app/api?username=Pet3r1512&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage)](https://github.com/anuraghazra/github-readme-stats)))
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Pet3r1512&layout=compact&hide_border=true)]([https://github.com/Pet3r1512](https://github-stats-extended.vercel.app/api/top-langs/?username=Pet3r1512&layout=compact)](https://github.com/anuraghazra/github-readme-stats)))
+[![Peter's GitHub stats](https://github-stats-extended.vercel.app/api?username=Pet3r1512&show_icons=true&hide_border=true&count_private=true&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage)](https://github.com/Pet3r1512)
+[![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=Pet3r1512&layout=compact&hide_border=true)](https://github.com/Pet3r1512)
