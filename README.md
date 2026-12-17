@@ -24,7 +24,7 @@ Full-stack app for tracking transactions, budgets and spending analytics.
 - Cut initial database request latency from **2s+ to ~90ms** using scheduled Cron Triggers to counter Neon scale-to-zero
 - Auth hardening with Cloudflare Turnstile and progressive email-based login lockout (Cloudflare KV)
 - Dockerised dev environment, GitHub Actions CI/CD with PR staging deploys and tag-triggered production releases
-- Playwright end-to-end tests; **17 production releases** with semantic versioning
+- Playwright end-to-end tests; **20+ production releases** with semantic versioning
 - [Repository](https://github.com/Pet3r1512/Zemonie)
 
 ### [DevIniter](https://deviniter.vercel.app) · Open-source CLI
